@@ -1,0 +1,7 @@
+# robots.txt for Stackhouse
+# Edit the Sitemap line if the domain changes.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://stackhouse.vishnuanilkumar.in/sitemap.xml
